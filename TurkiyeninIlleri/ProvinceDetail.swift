@@ -49,7 +49,7 @@ struct ProvinceDetail: View {
         if let forecast {
             let condition = Condition(code: forecast.current.weatherCode)
             HStack {
-                Label(condition.text, systemImage: condition.symbol).symbolRenderingMode(.multicolor)
+                Label { Text(condition.text) } icon: { WeatherIcon(condition: condition) }
                 Spacer()
                 Text(degrees(forecast.current.temperature)).font(.title2.bold())
             }
@@ -57,9 +57,7 @@ struct ProvinceDetail: View {
                 HStack {
                     Text(day.date?.formatted(utcWeekday) ?? day.id)
                     Spacer()
-                    Image(systemName: day.condition.symbol)
-                        .symbolRenderingMode(.multicolor)
-                        .accessibilityLabel(day.condition.text)
+                    WeatherIcon(condition: day.condition).accessibilityLabel(day.condition.text)
                     Text("\(degrees(day.min)) / \(degrees(day.max))").monospacedDigit()
                 }
             }
@@ -97,4 +95,15 @@ struct ProvinceDetail: View {
 
 #Preview {
     NavigationStack { ProvinceDetail(province: Province.all[33]) }
+}
+
+private struct WeatherIcon: View {
+    let condition: Condition
+
+    var body: some View {
+        let colors = condition.colors
+        Image(systemName: condition.symbol)
+            .symbolRenderingMode(.palette)
+            .foregroundStyle(colors[0], colors[1], colors.last ?? colors[1])
+    }
 }

@@ -1,4 +1,4 @@
-import Foundation
+import SwiftUI
 
 /// The answer of https://api.open-meteo.com/v1/forecast for the fields in `load`.
 struct Forecast: Decodable, Sendable {
@@ -99,6 +99,17 @@ struct Condition: Sendable {
         case 71...77, 85, 86: ("Snow", "cloud.snow.fill")
         case 95...99: ("Thunderstorm", "cloud.bolt.rain.fill")
         default: ("Unknown", "questionmark.circle")
+        }
+    }
+
+    /// The colors of the symbol's layers. The multicolor symbols have white clouds, which disappear on a white background.
+    var colors: [Color] {
+        switch symbol {
+        case "sun.max.fill": [.yellow, .yellow]
+        case "cloud.sun.fill": [.gray, .yellow]
+        case "cloud.fog.fill": [.gray, .gray]
+        case "cloud.bolt.rain.fill": [.gray, .yellow, .cyan]
+        default: [.gray, .cyan]
         }
     }
 }
