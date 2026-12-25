@@ -1,14 +1,40 @@
-# Türkiye'nin İlleri Uygulaması
+# Provinces of Türkiye
 
-Türkiye'nin İlleri, Swift 4.2 ile geliştirilen bir iOS uygulamasıdır.
+[![CI](https://github.com/halilozel1903/TurkiyeninIlleriApp/actions/workflows/ci.yml/badge.svg)](https://github.com/halilozel1903/TurkiyeninIlleriApp/actions/workflows/ci.yml)
 
-Uygulamada 4 ana bölüm olacaktır. Bunlar aşağıdaki gibidir : 
+*Türkiye'nin İlleri*: an iOS app about the 81 provinces of Türkiye, written in SwiftUI.
 
-- İller : Türkiye'nin 81 adet ile ilgili kısa bilgiler bulunmaktadır. İllere ait yemekler,telefon kodu,
-meşhur yerler, bulunduğu bölge ve yüz ölçüm bilgileri verilmektedir.
+<!-- shots -->
 
-- Hava Durumu : İstenilen alana şehrin adı girilerek anlık olarak şehre ait hava durum bilgisini görebileceksiniz.
+## Features
 
-- Test :  Bu bölümde İller bölümünde öğrendiklerinizi deneyebileceğiniz bir bölümdür.
+- **Provinces**: all 81, with search by name or plate number and a filter by region. Searching works without the Turkish letters: "sanliurfa" finds Şanlıurfa.
+- **Details**: what the province is known for, its region, population, area, altitude, area code and districts.
+- **Weather**: the weather now and for the next three days, from [Open-Meteo](https://open-meteo.com). No key is needed.
+- **Quiz**: ten questions about plate numbers and regions, made from the same data. Every round is different.
 
-- İletişim : Geliştiriciye ait bilgilere ulaşabileceğiniz bölümdür. Kullanıcının lokasyon bilgisini, mail, telefon bilgisini ve kullanıcının diğer uygulamalarına erişebilmek için bir siteyi görüntüleyeceksiniz.
+## How it works
+
+| File | |
+| :--- | :--- |
+| `provinces.json`, `Province.swift` | The data and the search |
+| `Forecast.swift` | Reads the weather with `URLSession` and `Decodable` |
+| `Quiz.swift` | Makes the questions and counts the score. Has no user interface |
+| `ProvinceList`, `ProvinceDetail`, `QuizView` | The screens |
+
+There are no dependencies.
+
+## Requirements
+
+- iOS 17 or later
+- Xcode 27, Swift 6
+
+Open `TurkiyeninIlleri.xcodeproj` and run it.
+
+## Data
+
+The facts come from [turkiye-api](https://github.com/ubeydeozdmr/turkiye-api) by Ubeyde Emir Özdemir ([MIT](https://github.com/ubeydeozdmr/turkiye-api/blob/main/LICENSE)), which collects them from TÜİK and other public sources. The regions of three provinces are corrected here.
+
+## License
+
+[MIT](LICENSE)
