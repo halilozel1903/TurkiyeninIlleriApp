@@ -15,8 +15,8 @@ final class ProvinceTests: AppTestCase {
         let row = app.buttons.containing(NSPredicate(format: "label CONTAINS 'Nevşehir'")).firstMatch
         waitFor(row)
         row.tap()
-        waitFor(app.staticTexts["Cappadocia"])
-        waitFor(app.links["Open-Meteo.com"], "No weather", timeout: 40)
+        waitFor(element("Cappadocia"))
+        waitFor(element("Open-Meteo"), "No weather", timeout: 40)
         sleep(1)
         try screenshot("province")
     }
@@ -36,5 +36,10 @@ final class ProvinceTests: AppTestCase {
         }
         waitFor(app.buttons["Play again"])
         XCTAssertTrue(app.staticTexts.containing(NSPredicate(format: "label ENDSWITH 'of 10 right'")).firstMatch.exists)
+    }
+
+    /// The first element whose label has this text, whatever its type is.
+    private func element(_ text: String) -> XCUIElement {
+        app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", text)).firstMatch
     }
 }

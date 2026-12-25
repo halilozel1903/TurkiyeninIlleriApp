@@ -21,7 +21,11 @@ struct ProvinceList: View {
             }
             .navigationTitle("Provinces")
             .navigationDestination(for: Province.self) { ProvinceDetail(province: $0) }
-            .searchable(text: $search, prompt: "Name or plate number")
+            .searchable(
+                text: $search,
+                placement: .navigationBarDrawer(displayMode: .always),
+                prompt: "Name or plate number"
+            )
             .toolbar {
                 Menu("Region", systemImage: "line.3.horizontal.decrease") {
                     Picker("Region", selection: $region) {
