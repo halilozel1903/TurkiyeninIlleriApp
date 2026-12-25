@@ -1,0 +1,2353 @@
+[
+ {
+  "plate": 1,
+  "name": "Adana",
+  "image": "adana",
+  "region": "Mediterranean",
+  "population": 2283609,
+  "area": 13844,
+  "altitude": 25,
+  "areaCodes": [
+   322
+  ],
+  "latitude": 36.9864,
+  "longitude": 35.3253,
+  "famousFor": "Adana kebab",
+  "districts": [
+   "Aladağ",
+   "Ceyhan",
+   "Feke",
+   "Karaisalı",
+   "Karataş",
+   "Kozan",
+   "Pozantı",
+   "Saimbeyli",
+   "Sarıçam",
+   "Seyhan",
+   "Tufanbeyli",
+   "Yumurtalık",
+   "Yüreğir",
+   "Çukurova",
+   "İmamoğlu"
+  ]
+ },
+ {
+  "plate": 2,
+  "name": "Adıyaman",
+  "image": "adiyaman",
+  "region": "Southeastern Anatolia",
+  "population": 617821,
+  "area": 7337,
+  "altitude": 701,
+  "areaCodes": [
+   416
+  ],
+  "latitude": 37.7603,
+  "longitude": 38.2773,
+  "famousFor": "Mount Nemrut",
+  "districts": [
+   "Besni",
+   "Gerger",
+   "Gölbaşı",
+   "Kahta",
+   "Merkez",
+   "Samsat",
+   "Sincik",
+   "Tut",
+   "Çelikhan"
+  ]
+ },
+ {
+  "plate": 3,
+  "name": "Afyonkarahisar",
+  "image": "afyonkarahisar",
+  "region": "Aegean",
+  "population": 751808,
+  "area": 14016,
+  "altitude": 1012,
+  "areaCodes": [
+   272
+  ],
+  "latitude": 38.7569,
+  "longitude": 30.5387,
+  "famousFor": "Sucuk, spicy sausage",
+  "districts": [
+   "Bayat",
+   "Başmakçı",
+   "Bolvadin",
+   "Dazkırı",
+   "Dinar",
+   "Emirdağ",
+   "Evciler",
+   "Hocalar",
+   "Kızılören",
+   "Merkez",
+   "Sandıklı",
+   "Sinanpaşa",
+   "Sultandağı",
+   "Çay",
+   "Çobanlar",
+   "İhsaniye",
+   "İscehisar",
+   "Şuhut"
+  ]
+ },
+ {
+  "plate": 4,
+  "name": "Ağrı",
+  "image": "agri",
+  "region": "Eastern Anatolia",
+  "population": 491489,
+  "area": 11099,
+  "altitude": 1630,
+  "areaCodes": [
+   472
+  ],
+  "latitude": 39.7191,
+  "longitude": 43.0505,
+  "famousFor": "Mount Ararat",
+  "districts": [
+   "Diyadin",
+   "Doğubayazıt",
+   "Eleşkirt",
+   "Hamur",
+   "Merkez",
+   "Patnos",
+   "Taşlıçay",
+   "Tutak"
+  ]
+ },
+ {
+  "plate": 68,
+  "name": "Aksaray",
+  "image": "aksaray",
+  "region": "Central Anatolia",
+  "population": 441136,
+  "area": 7659,
+  "altitude": 1228,
+  "areaCodes": [
+   382
+  ],
+  "latitude": 38.3705,
+  "longitude": 34.0269,
+  "famousFor": "Homemade noodles with cheese and walnuts",
+  "districts": [
+   "Ağaçören",
+   "Eskil",
+   "Gülağaç",
+   "Güzelyurt",
+   "Merkez",
+   "Ortaköy",
+   "Sarıyahşi",
+   "Sultanhanı"
+  ]
+ },
+ {
+  "plate": 5,
+  "name": "Amasya",
+  "image": "amasya",
+  "region": "Black Sea",
+  "population": 342242,
+  "area": 5628,
+  "altitude": 400,
+  "areaCodes": [
+   358
+  ],
+  "latitude": 40.6503,
+  "longitude": 35.8329,
+  "famousFor": "Apples",
+  "districts": [
+   "Göynücek",
+   "Gümüşhacıköy",
+   "Hamamözü",
+   "Merkez",
+   "Merzifon",
+   "Suluova",
+   "Taşova"
+  ]
+ },
+ {
+  "plate": 6,
+  "name": "Ankara",
+  "image": "ankara",
+  "region": "Central Anatolia",
+  "population": 5910320,
+  "area": 25632,
+  "altitude": 905,
+  "areaCodes": [
+   312
+  ],
+  "latitude": 39.9208,
+  "longitude": 32.854,
+  "famousFor": "The Angora goat",
+  "districts": [
+   "Akyurt",
+   "Altındağ",
+   "Ayaş",
+   "Bala",
+   "Beypazarı",
+   "Elmadağ",
+   "Etimesgut",
+   "Evren",
+   "Gölbaşı",
+   "Güdül",
+   "Haymana",
+   "Kahramankazan",
+   "Kalecik",
+   "Keçiören",
+   "Kızılcahamam",
+   "Mamak",
+   "Nallıhan",
+   "Polatlı",
+   "Pursaklar",
+   "Sincan",
+   "Yenimahalle",
+   "Çamlıdere",
+   "Çankaya",
+   "Çubuk",
+   "Şereflikoçhisar"
+  ]
+ },
+ {
+  "plate": 7,
+  "name": "Antalya",
+  "image": "antalya",
+  "region": "Mediterranean",
+  "population": 2777677,
+  "area": 20177,
+  "altitude": 62,
+  "areaCodes": [
+   242
+  ],
+  "latitude": 36.8866,
+  "longitude": 30.703,
+  "famousFor": "Alanya Castle",
+  "districts": [
+   "Akseki",
+   "Aksu",
+   "Alanya",
+   "Demre",
+   "Döşemealtı",
+   "Elmalı",
+   "Finike",
+   "Gazipaşa",
+   "Gündoğmuş",
+   "Kaş",
+   "Kemer",
+   "Kepez",
+   "Konyaaltı",
+   "Korkuteli",
+   "Kumluca",
+   "Manavgat",
+   "Muratpaşa",
+   "Serik",
+   "İbradı"
+  ]
+ },
+ {
+  "plate": 75,
+  "name": "Ardahan",
+  "image": "ardahan",
+  "region": "Eastern Anatolia",
+  "population": 90392,
+  "area": 4934,
+  "altitude": 1799,
+  "areaCodes": [
+   478
+  ],
+  "latitude": 41.1103,
+  "longitude": 42.7036,
+  "famousFor": "Flour halva",
+  "districts": [
+   "Damal",
+   "Göle",
+   "Hanak",
+   "Merkez",
+   "Posof",
+   "Çıldır"
+  ]
+ },
+ {
+  "plate": 8,
+  "name": "Artvin",
+  "image": "artvin",
+  "region": "Black Sea",
+  "population": 167531,
+  "area": 7393,
+  "altitude": 530,
+  "areaCodes": [
+   466
+  ],
+  "latitude": 41.1831,
+  "longitude": 41.8287,
+  "famousFor": "Bulls of the Kafkasör festival",
+  "districts": [
+   "Ardanuç",
+   "Arhavi",
+   "Borçka",
+   "Hopa",
+   "Kemalpaşa",
+   "Merkez",
+   "Murgul",
+   "Yusufeli",
+   "Şavşat"
+  ]
+ },
+ {
+  "plate": 9,
+  "name": "Aydın",
+  "image": "aydin",
+  "region": "Aegean",
+  "population": 1172107,
+  "area": 8116,
+  "altitude": 92,
+  "areaCodes": [
+   256
+  ],
+  "latitude": 37.8484,
+  "longitude": 27.8436,
+  "famousFor": "Figs",
+  "districts": [
+   "Bozdoğan",
+   "Buharkent",
+   "Didim",
+   "Efeler",
+   "Germencik",
+   "Karacasu",
+   "Karpuzlu",
+   "Koçarlı",
+   "Kuyucak",
+   "Kuşadası",
+   "Köşk",
+   "Nazilli",
+   "Sultanhisar",
+   "Söke",
+   "Yenipazar",
+   "Çine",
+   "İncirliova"
+  ]
+ },
+ {
+  "plate": 10,
+  "name": "Balıkesir",
+  "image": "balikesir",
+  "region": "Marmara",
+  "population": 1284517,
+  "area": 14583,
+  "altitude": 145,
+  "areaCodes": [
+   266
+  ],
+  "latitude": 39.6474,
+  "longitude": 27.888,
+  "famousFor": "Höşmerim, a cheese dessert",
+  "districts": [
+   "Altıeylül",
+   "Ayvalık",
+   "Balya",
+   "Bandırma",
+   "Bigadiç",
+   "Burhaniye",
+   "Dursunbey",
+   "Edremit",
+   "Erdek",
+   "Gömeç",
+   "Gönen",
+   "Havran",
+   "Karesi",
+   "Kepsut",
+   "Manyas",
+   "Marmara",
+   "Savaştepe",
+   "Susurluk",
+   "Sındırgı",
+   "İvrindi"
+  ]
+ },
+ {
+  "plate": 74,
+  "name": "Bartın",
+  "image": "bartin",
+  "region": "Black Sea",
+  "population": 206663,
+  "area": 2330,
+  "altitude": 12,
+  "areaCodes": [
+   378
+  ],
+  "latitude": 41.635,
+  "longitude": 32.3366,
+  "famousFor": "Wild greens from the pan",
+  "districts": [
+   "Amasra",
+   "Kurucaşile",
+   "Merkez",
+   "Ulus"
+  ]
+ },
+ {
+  "plate": 72,
+  "name": "Batman",
+  "image": "batman",
+  "region": "Southeastern Anatolia",
+  "population": 662626,
+  "area": 4477,
+  "altitude": 570,
+  "areaCodes": [
+   488
+  ],
+  "latitude": 37.8836,
+  "longitude": 41.1278,
+  "famousFor": "Mumbar, stuffed intestines",
+  "districts": [
+   "Beşiri",
+   "Gercüş",
+   "Hasankeyf",
+   "Kozluk",
+   "Merkez",
+   "Sason"
+  ]
+ },
+ {
+  "plate": 69,
+  "name": "Bayburt",
+  "image": "bayburt",
+  "region": "Black Sea",
+  "population": 82836,
+  "area": 3746,
+  "altitude": 1555,
+  "areaCodes": [
+   458
+  ],
+  "latitude": 40.2552,
+  "longitude": 40.2205,
+  "famousFor": "Stuffed vine leaves",
+  "districts": [
+   "Aydıntepe",
+   "Demirözü",
+   "Merkez"
+  ]
+ },
+ {
+  "plate": 11,
+  "name": "Bilecik",
+  "image": "bilecik",
+  "region": "Marmara",
+  "population": 228995,
+  "area": 4179,
+  "altitude": 513,
+  "areaCodes": [
+   228
+  ],
+  "latitude": 40.1435,
+  "longitude": 29.9753,
+  "famousFor": "Mantı with chickpeas",
+  "districts": [
+   "Bozüyük",
+   "Gölpazarı",
+   "Merkez",
+   "Osmaneli",
+   "Pazaryeri",
+   "Söğüt",
+   "Yenipazar",
+   "İnhisar"
+  ]
+ },
+ {
+  "plate": 12,
+  "name": "Bingöl",
+  "image": "bingol",
+  "region": "Eastern Anatolia",
+  "population": 282299,
+  "area": 8004,
+  "altitude": 1159,
+  "areaCodes": [
+   426
+  ],
+  "latitude": 38.8861,
+  "longitude": 40.4972,
+  "famousFor": "Meat and vegetables on an iron plate",
+  "districts": [
+   "Adaklı",
+   "Genç",
+   "Karlıova",
+   "Kiğı",
+   "Merkez",
+   "Solhan",
+   "Yayladere",
+   "Yedisu"
+  ]
+ },
+ {
+  "plate": 13,
+  "name": "Bitlis",
+  "image": "bitlis",
+  "region": "Eastern Anatolia",
+  "population": 360423,
+  "area": 8294,
+  "altitude": 1637,
+  "areaCodes": [
+   434
+  ],
+  "latitude": 38.4021,
+  "longitude": 42.1085,
+  "famousFor": "Büryan, pit-roasted lamb",
+  "districts": [
+   "Adilcevaz",
+   "Ahlat",
+   "Güroymak",
+   "Hizan",
+   "Merkez",
+   "Mutki",
+   "Tatvan"
+  ]
+ },
+ {
+  "plate": 14,
+  "name": "Bolu",
+  "image": "bolu",
+  "region": "Black Sea",
+  "population": 327173,
+  "area": 8313,
+  "altitude": 741,
+  "areaCodes": [
+   374
+  ],
+  "latitude": 40.7333,
+  "longitude": 31.611,
+  "famousFor": "Gözleme, a filled flatbread",
+  "districts": [
+   "Dörtdivan",
+   "Gerede",
+   "Göynük",
+   "Kıbrıscık",
+   "Mengen",
+   "Merkez",
+   "Mudurnu",
+   "Seben",
+   "Yeniçağa"
+  ]
+ },
+ {
+  "plate": 15,
+  "name": "Burdur",
+  "image": "burdur",
+  "region": "Mediterranean",
+  "population": 277226,
+  "area": 7175,
+  "altitude": 963,
+  "areaCodes": [
+   248
+  ],
+  "latitude": 37.7248,
+  "longitude": 30.2887,
+  "famousFor": "Burdur shish",
+  "districts": [
+   "Altınyayla",
+   "Ağlasun",
+   "Bucak",
+   "Gölhisar",
+   "Karamanlı",
+   "Kemer",
+   "Merkez",
+   "Tefenni",
+   "Yeşilova",
+   "Çavdır",
+   "Çeltikçi"
+  ]
+ },
+ {
+  "plate": 16,
+  "name": "Bursa",
+  "image": "bursa",
+  "region": "Marmara",
+  "population": 3263011,
+  "area": 10813,
+  "altitude": 238,
+  "areaCodes": [
+   224
+  ],
+  "latitude": 40.1826,
+  "longitude": 29.0675,
+  "famousFor": "İskender kebab",
+  "districts": [
+   "Büyükorhan",
+   "Gemlik",
+   "Gürsu",
+   "Harmancık",
+   "Karacabey",
+   "Keles",
+   "Kestel",
+   "Mudanya",
+   "Mustafakemalpaşa",
+   "Nilüfer",
+   "Orhaneli",
+   "Orhangazi",
+   "Osmangazi",
+   "Yenişehir",
+   "Yıldırım",
+   "İnegöl",
+   "İznik"
+  ]
+ },
+ {
+  "plate": 17,
+  "name": "Çanakkale",
+  "image": "canakkale",
+  "region": "Marmara",
+  "population": 573976,
+  "area": 9817,
+  "altitude": 11,
+  "areaCodes": [
+   286
+  ],
+  "latitude": 40.1463,
+  "longitude": 26.4029,
+  "famousFor": "Tomatoes",
+  "districts": [
+   "Ayvacık",
+   "Bayramiç",
+   "Biga",
+   "Bozcaada",
+   "Eceabat",
+   "Ezine",
+   "Gelibolu",
+   "Gökçeada",
+   "Lapseki",
+   "Merkez",
+   "Yenice",
+   "Çan"
+  ]
+ },
+ {
+  "plate": 18,
+  "name": "Çankırı",
+  "image": "cankiri",
+  "region": "Central Anatolia",
+  "population": 200549,
+  "area": 7542,
+  "altitude": 730,
+  "areaCodes": [
+   376
+  ],
+  "latitude": 40.5972,
+  "longitude": 33.6213,
+  "famousFor": "Rose-shaped pastries",
+  "districts": [
+   "Atkaracalar",
+   "Bayramören",
+   "Eldivan",
+   "Ilgaz",
+   "Korgun",
+   "Kurşunlu",
+   "Kızılırmak",
+   "Merkez",
+   "Orta",
+   "Yapraklı",
+   "Çerkeş",
+   "Şabanözü"
+  ]
+ },
+ {
+  "plate": 19,
+  "name": "Çorum",
+  "image": "corum",
+  "region": "Black Sea",
+  "population": 519590,
+  "area": 12428,
+  "altitude": 822,
+  "areaCodes": [
+   364
+  ],
+  "latitude": 40.5499,
+  "longitude": 34.9537,
+  "famousFor": "Leblebi, roasted chickpeas",
+  "districts": [
+   "Alaca",
+   "Bayat",
+   "Boğazkale",
+   "Dodurga",
+   "Kargı",
+   "Laçin",
+   "Mecitözü",
+   "Merkez",
+   "Ortaköy",
+   "Osmancık",
+   "Oğuzlar",
+   "Sungurlu",
+   "Uğurludağ",
+   "İskilip"
+  ]
+ },
+ {
+  "plate": 20,
+  "name": "Denizli",
+  "image": "denizli",
+  "region": "Aegean",
+  "population": 1060975,
+  "area": 12134,
+  "altitude": 392,
+  "areaCodes": [
+   258
+  ],
+  "latitude": 37.7828,
+  "longitude": 29.0966,
+  "famousFor": "The terraces of Pamukkale",
+  "districts": [
+   "Acıpayam",
+   "Babadağ",
+   "Baklan",
+   "Bekilli",
+   "Beyağaç",
+   "Bozkurt",
+   "Buldan",
+   "Güney",
+   "Honaz",
+   "Kale",
+   "Merkezefendi",
+   "Pamukkale",
+   "Sarayköy",
+   "Serinhisar",
+   "Tavas",
+   "Çal",
+   "Çameli",
+   "Çardak",
+   "Çivril"
+  ]
+ },
+ {
+  "plate": 21,
+  "name": "Diyarbakır",
+  "image": "diyarbakir",
+  "region": "Southeastern Anatolia",
+  "population": 1852356,
+  "area": 15168,
+  "altitude": 674,
+  "areaCodes": [
+   412
+  ],
+  "latitude": 37.9162,
+  "longitude": 40.2364,
+  "famousFor": "Watermelons",
+  "districts": [
+   "Bağlar",
+   "Bismil",
+   "Dicle",
+   "Ergani",
+   "Eğil",
+   "Hani",
+   "Hazro",
+   "Kayapınar",
+   "Kocaköy",
+   "Kulp",
+   "Lice",
+   "Silvan",
+   "Sur",
+   "Yenişehir",
+   "Çermik",
+   "Çüngüş",
+   "Çınar"
+  ]
+ },
+ {
+  "plate": 81,
+  "name": "Düzce",
+  "image": "duzce",
+  "region": "Black Sea",
+  "population": 415622,
+  "area": 2492,
+  "altitude": 149,
+  "areaCodes": [
+   380
+  ],
+  "latitude": 40.8392,
+  "longitude": 31.1595,
+  "famousFor": "Chestnuts",
+  "districts": [
+   "Akçakoca",
+   "Cumayeri",
+   "Gölyaka",
+   "Gümüşova",
+   "Kaynaşlı",
+   "Merkez",
+   "Yığılca",
+   "Çilimli"
+  ]
+ },
+ {
+  "plate": 22,
+  "name": "Edirne",
+  "image": "edirne",
+  "region": "Marmara",
+  "population": 422438,
+  "area": 6145,
+  "altitude": 50,
+  "areaCodes": [
+   284
+  ],
+  "latitude": 41.6759,
+  "longitude": 26.5587,
+  "famousFor": "Fried liver",
+  "districts": [
+   "Enez",
+   "Havsa",
+   "Keşan",
+   "Lalapaşa",
+   "Meriç",
+   "Merkez",
+   "Süloğlu",
+   "Uzunköprü",
+   "İpsala"
+  ]
+ },
+ {
+  "plate": 23,
+  "name": "Elazığ",
+  "image": "elazig",
+  "region": "Eastern Anatolia",
+  "population": 605678,
+  "area": 9383,
+  "altitude": 1041,
+  "areaCodes": [
+   424
+  ],
+  "latitude": 38.6747,
+  "longitude": 39.2227,
+  "famousFor": "Keban Dam",
+  "districts": [
+   "Alacakaya",
+   "Arıcak",
+   "Ağın",
+   "Baskil",
+   "Karakoçan",
+   "Keban",
+   "Kovancılar",
+   "Maden",
+   "Merkez",
+   "Palu",
+   "Sivrice"
+  ]
+ },
+ {
+  "plate": 24,
+  "name": "Erzincan",
+  "image": "erzincan",
+  "region": "Eastern Anatolia",
+  "population": 239625,
+  "area": 11815,
+  "altitude": 1216,
+  "areaCodes": [
+   446
+  ],
+  "latitude": 39.7468,
+  "longitude": 39.491,
+  "famousFor": "Honey",
+  "districts": [
+   "Kemah",
+   "Kemaliye",
+   "Merkez",
+   "Otlukbeli",
+   "Refahiye",
+   "Tercan",
+   "Çayırlı",
+   "Üzümlü",
+   "İliç"
+  ]
+ },
+ {
+  "plate": 25,
+  "name": "Erzurum",
+  "image": "erzurum",
+  "region": "Eastern Anatolia",
+  "population": 736877,
+  "area": 25006,
+  "altitude": 1923,
+  "areaCodes": [
+   442
+  ],
+  "latitude": 39.9063,
+  "longitude": 41.2728,
+  "famousFor": "Cağ kebab",
+  "districts": [
+   "Aziziye",
+   "Aşkale",
+   "Horasan",
+   "Hınıs",
+   "Karayazı",
+   "Karaçoban",
+   "Köprüköy",
+   "Narman",
+   "Oltu",
+   "Olur",
+   "Palandöken",
+   "Pasinler",
+   "Pazaryolu",
+   "Tekman",
+   "Tortum",
+   "Uzundere",
+   "Yakutiye",
+   "Çat",
+   "İspir",
+   "Şenkaya"
+  ]
+ },
+ {
+  "plate": 26,
+  "name": "Eskişehir",
+  "image": "eskisehir",
+  "region": "Central Anatolia",
+  "population": 927956,
+  "area": 13960,
+  "altitude": 796,
+  "areaCodes": [
+   222
+  ],
+  "latitude": 39.7744,
+  "longitude": 30.5191,
+  "famousFor": "Çibörek, a fried pastry",
+  "districts": [
+   "Alpu",
+   "Beylikova",
+   "Günyüzü",
+   "Han",
+   "Mahmudiye",
+   "Mihalgazi",
+   "Mihalıççık",
+   "Odunpazarı",
+   "Sarıcakaya",
+   "Seyitgazi",
+   "Sivrihisar",
+   "Tepebaşı",
+   "Çifteler",
+   "İnönü"
+  ]
+ },
+ {
+  "plate": 27,
+  "name": "Gaziantep",
+  "image": "gaziantep",
+  "region": "Southeastern Anatolia",
+  "population": 2222415,
+  "area": 6803,
+  "altitude": 838,
+  "areaCodes": [
+   342
+  ],
+  "latitude": 37.0628,
+  "longitude": 37.3793,
+  "famousFor": "Baklava",
+  "districts": [
+   "Araban",
+   "Karkamış",
+   "Nizip",
+   "Nurdağı",
+   "Oğuzeli",
+   "Yavuzeli",
+   "İslahiye",
+   "Şahinbey",
+   "Şehitkamil"
+  ]
+ },
+ {
+  "plate": 28,
+  "name": "Giresun",
+  "image": "giresun",
+  "region": "Black Sea",
+  "population": 455074,
+  "area": 7025,
+  "altitude": 14,
+  "areaCodes": [
+   454
+  ],
+  "latitude": 40.9174,
+  "longitude": 38.3848,
+  "famousFor": "Hazelnuts",
+  "districts": [
+   "Alucra",
+   "Bulancak",
+   "Dereli",
+   "Doğankent",
+   "Espiye",
+   "Eynesil",
+   "Görele",
+   "Güce",
+   "Keşap",
+   "Merkez",
+   "Piraziz",
+   "Tirebolu",
+   "Yağlıdere",
+   "Çamoluk",
+   "Çanakçı",
+   "Şebinkarahisar"
+  ]
+ },
+ {
+  "plate": 29,
+  "name": "Gümüşhane",
+  "image": "gumushane",
+  "region": "Black Sea",
+  "population": 138807,
+  "area": 6668,
+  "altitude": 1174,
+  "areaCodes": [
+   456
+  ],
+  "latitude": 40.4618,
+  "longitude": 39.4757,
+  "famousFor": "Köme, walnuts in mulberry paste",
+  "districts": [
+   "Kelkit",
+   "Köse",
+   "Kürtün",
+   "Merkez",
+   "Torul",
+   "Şiran"
+  ]
+ },
+ {
+  "plate": 30,
+  "name": "Hakkari",
+  "image": "hakkari",
+  "region": "Eastern Anatolia",
+  "population": 279681,
+  "area": 7095,
+  "altitude": 1756,
+  "areaCodes": [
+   438
+  ],
+  "latitude": 37.5767,
+  "longitude": 43.7378,
+  "famousFor": "Grilled meat",
+  "districts": [
+   "Derecik",
+   "Merkez",
+   "Yüksekova",
+   "Çukurca",
+   "Şemdinli"
+  ]
+ },
+ {
+  "plate": 31,
+  "name": "Hatay",
+  "image": "hatay",
+  "region": "Mediterranean",
+  "population": 1577531,
+  "area": 5524,
+  "altitude": 89,
+  "areaCodes": [
+   326
+  ],
+  "latitude": 36.2025,
+  "longitude": 36.1603,
+  "famousFor": "Künefe, a cheese dessert",
+  "districts": [
+   "Altınözü",
+   "Antakya",
+   "Arsuz",
+   "Belen",
+   "Defne",
+   "Dörtyol",
+   "Erzin",
+   "Hassa",
+   "Kumlu",
+   "Kırıkhan",
+   "Payas",
+   "Reyhanlı",
+   "Samandağ",
+   "Yayladağı",
+   "İskenderun"
+  ]
+ },
+ {
+  "plate": 76,
+  "name": "Iğdır",
+  "image": "igdir",
+  "region": "Eastern Anatolia",
+  "population": 205071,
+  "area": 3664,
+  "altitude": 860,
+  "areaCodes": [
+   476
+  ],
+  "latitude": 39.9219,
+  "longitude": 44.0468,
+  "famousFor": "Meatballs with potatoes",
+  "districts": [
+   "Aralık",
+   "Karakoyunlu",
+   "Merkez",
+   "Tuzluca"
+  ]
+ },
+ {
+  "plate": 32,
+  "name": "Isparta",
+  "image": "isparta",
+  "region": "Mediterranean",
+  "population": 445303,
+  "area": 8946,
+  "altitude": 1058,
+  "areaCodes": [
+   246
+  ],
+  "latitude": 37.7637,
+  "longitude": 30.5551,
+  "famousFor": "Roses",
+  "districts": [
+   "Aksu",
+   "Atabey",
+   "Eğirdir",
+   "Gelendost",
+   "Gönen",
+   "Keçiborlu",
+   "Merkez",
+   "Senirkent",
+   "Sütçüler",
+   "Uluborlu",
+   "Yalvaç",
+   "Yenişarbademli",
+   "Şarkikaraağaç"
+  ]
+ },
+ {
+  "plate": 34,
+  "name": "İstanbul",
+  "image": "istanbul",
+  "region": "Marmara",
+  "population": 15754053,
+  "area": 5461,
+  "altitude": 25,
+  "areaCodes": [
+   212,
+   216
+  ],
+  "latitude": 41.0064,
+  "longitude": 28.9759,
+  "famousFor": "The Bosphorus",
+  "districts": [
+   "Adalar",
+   "Arnavutköy",
+   "Ataşehir",
+   "Avcılar",
+   "Bahçelievler",
+   "Bakırköy",
+   "Bayrampaşa",
+   "Bağcılar",
+   "Başakşehir",
+   "Beykoz",
+   "Beylikdüzü",
+   "Beyoğlu",
+   "Beşiktaş",
+   "Büyükçekmece",
+   "Esenler",
+   "Esenyurt",
+   "Eyüpsultan",
+   "Fatih",
+   "Gaziosmanpaşa",
+   "Güngören",
+   "Kadıköy",
+   "Kartal",
+   "Kağıthane",
+   "Küçükçekmece",
+   "Maltepe",
+   "Pendik",
+   "Sancaktepe",
+   "Sarıyer",
+   "Silivri",
+   "Sultanbeyli",
+   "Sultangazi",
+   "Tuzla",
+   "Zeytinburnu",
+   "Çatalca",
+   "Çekmeköy",
+   "Ümraniye",
+   "Üsküdar",
+   "Şile",
+   "Şişli"
+  ]
+ },
+ {
+  "plate": 35,
+  "name": "İzmir",
+  "image": "izmir",
+  "region": "Aegean",
+  "population": 4504185,
+  "area": 11891,
+  "altitude": 9,
+  "areaCodes": [
+   232
+  ],
+  "latitude": 38.4193,
+  "longitude": 27.1285,
+  "famousFor": "Boyoz and eggs",
+  "districts": [
+   "Aliağa",
+   "Balçova",
+   "Bayraklı",
+   "Bayındır",
+   "Bergama",
+   "Beydağ",
+   "Bornova",
+   "Buca",
+   "Dikili",
+   "Foça",
+   "Gaziemir",
+   "Güzelbahçe",
+   "Karabağlar",
+   "Karaburun",
+   "Karşıyaka",
+   "Kemalpaşa",
+   "Kiraz",
+   "Konak",
+   "Kınık",
+   "Menderes",
+   "Menemen",
+   "Narlıdere",
+   "Seferihisar",
+   "Selçuk",
+   "Tire",
+   "Torbalı",
+   "Urla",
+   "Çeşme",
+   "Çiğli",
+   "Ödemiş"
+  ]
+ },
+ {
+  "plate": 46,
+  "name": "Kahramanmaraş",
+  "image": "kahramanmaras",
+  "region": "Mediterranean",
+  "population": 1146278,
+  "area": 14520,
+  "altitude": 562,
+  "areaCodes": [
+   344
+  ],
+  "latitude": 37.5813,
+  "longitude": 36.9275,
+  "famousFor": "Walnuts in grape paste",
+  "districts": [
+   "Afşin",
+   "Andırın",
+   "Dulkadiroğlu",
+   "Ekinözü",
+   "Elbistan",
+   "Göksun",
+   "Nurhak",
+   "Onikişubat",
+   "Pazarcık",
+   "Türkoğlu",
+   "Çağlayancerit"
+  ]
+ },
+ {
+  "plate": 78,
+  "name": "Karabük",
+  "image": "karabuk",
+  "region": "Black Sea",
+  "population": 249614,
+  "area": 4142,
+  "altitude": 264,
+  "areaCodes": [
+   370
+  ],
+  "latitude": 41.1955,
+  "longitude": 32.6231,
+  "famousFor": "The houses of Safranbolu",
+  "districts": [
+   "Eflani",
+   "Eskipazar",
+   "Merkez",
+   "Ovacık",
+   "Safranbolu",
+   "Yenice"
+  ]
+ },
+ {
+  "plate": 70,
+  "name": "Karaman",
+  "image": "karaman",
+  "region": "Central Anatolia",
+  "population": 262355,
+  "area": 8678,
+  "altitude": 1063,
+  "areaCodes": [
+   338
+  ],
+  "latitude": 37.1809,
+  "longitude": 33.2195,
+  "famousFor": "Vegetables in a clay pot",
+  "districts": [
+   "Ayrancı",
+   "Başyayla",
+   "Ermenek",
+   "Kazımkarabekir",
+   "Merkez",
+   "Sarıveliler"
+  ]
+ },
+ {
+  "plate": 36,
+  "name": "Kars",
+  "image": "kars",
+  "region": "Eastern Anatolia",
+  "population": 268991,
+  "area": 10193,
+  "altitude": 1756,
+  "areaCodes": [
+   474
+  ],
+  "latitude": 40.6071,
+  "longitude": 43.0948,
+  "famousFor": "Kars cheese",
+  "districts": [
+   "Akyaka",
+   "Arpaçay",
+   "Digor",
+   "Kağızman",
+   "Merkez",
+   "Sarıkamış",
+   "Selim",
+   "Susuz"
+  ]
+ },
+ {
+  "plate": 37,
+  "name": "Kastamonu",
+  "image": "kastamonu",
+  "region": "Black Sea",
+  "population": 379934,
+  "area": 13064,
+  "altitude": 814,
+  "areaCodes": [
+   366
+  ],
+  "latitude": 41.3765,
+  "longitude": 33.777,
+  "famousFor": "Kastamonu simit",
+  "districts": [
+   "Abana",
+   "Araç",
+   "Azdavay",
+   "Ağlı",
+   "Bozkurt",
+   "Cide",
+   "Daday",
+   "Devrekani",
+   "Doğanyurt",
+   "Hanönü",
+   "Küre",
+   "Merkez",
+   "Pınarbaşı",
+   "Seydiler",
+   "Taşköprü",
+   "Tosya",
+   "Çatalzeytin",
+   "İhsangazi",
+   "İnebolu",
+   "Şenpazar"
+  ]
+ },
+ {
+  "plate": 38,
+  "name": "Kayseri",
+  "image": "kayseri",
+  "region": "Central Anatolia",
+  "population": 1458991,
+  "area": 16970,
+  "altitude": 1060,
+  "areaCodes": [
+   352
+  ],
+  "latitude": 38.7219,
+  "longitude": 35.4873,
+  "famousFor": "Pastırma, cured beef",
+  "districts": [
+   "Akkışla",
+   "Bünyan",
+   "Develi",
+   "Felahiye",
+   "Hacılar",
+   "Kocasinan",
+   "Melikgazi",
+   "Pınarbaşı",
+   "Sarıoğlan",
+   "Sarız",
+   "Talas",
+   "Tomarza",
+   "Yahyalı",
+   "Yeşilhisar",
+   "Özvatan",
+   "İncesu"
+  ]
+ },
+ {
+  "plate": 79,
+  "name": "Kilis",
+  "image": "kilis",
+  "region": "Southeastern Anatolia",
+  "population": 157363,
+  "area": 1412,
+  "altitude": 660,
+  "areaCodes": [
+   348
+  ],
+  "latitude": 36.7166,
+  "longitude": 37.1146,
+  "famousFor": "Handmade quilts",
+  "districts": [
+   "Elbeyli",
+   "Merkez",
+   "Musabeyli",
+   "Polateli"
+  ]
+ },
+ {
+  "plate": 71,
+  "name": "Kırıkkale",
+  "image": "kirikkale",
+  "region": "Central Anatolia",
+  "population": 282830,
+  "area": 4791,
+  "altitude": 746,
+  "areaCodes": [
+   318
+  ],
+  "latitude": 39.841,
+  "longitude": 33.5059,
+  "famousFor": "The city of Kırıkkale",
+  "districts": [
+   "Bahşılı",
+   "Balışeyh",
+   "Delice",
+   "Karakeçili",
+   "Keskin",
+   "Merkez",
+   "Sulakyurt",
+   "Yahşihan",
+   "Çelebi"
+  ]
+ },
+ {
+  "plate": 39,
+  "name": "Kırklareli",
+  "image": "kirklareli",
+  "region": "Marmara",
+  "population": 379595,
+  "area": 6459,
+  "altitude": 231,
+  "areaCodes": [
+   288
+  ],
+  "latitude": 41.737,
+  "longitude": 27.2236,
+  "famousFor": "Roast poultry",
+  "districts": [
+   "Babaeski",
+   "Demirköy",
+   "Kofçaz",
+   "Lüleburgaz",
+   "Merkez",
+   "Pehlivanköy",
+   "Pınarhisar",
+   "Vize"
+  ]
+ },
+ {
+  "plate": 40,
+  "name": "Kırşehir",
+  "image": "kirsehir",
+  "region": "Central Anatolia",
+  "population": 242777,
+  "area": 6584,
+  "altitude": 991,
+  "areaCodes": [
+   386
+  ],
+  "latitude": 39.1461,
+  "longitude": 34.1606,
+  "famousFor": "Apricots filled with walnuts",
+  "districts": [
+   "Akpınar",
+   "Akçakent",
+   "Boztepe",
+   "Kaman",
+   "Merkez",
+   "Mucur",
+   "Çiçekdağı"
+  ]
+ },
+ {
+  "plate": 41,
+  "name": "Kocaeli",
+  "image": "kocaeli",
+  "region": "Marmara",
+  "population": 2161171,
+  "area": 3397,
+  "altitude": 4,
+  "areaCodes": [
+   262
+  ],
+  "latitude": 40.7654,
+  "longitude": 29.9407,
+  "famousFor": "Homemade noodles",
+  "districts": [
+   "Başiskele",
+   "Darıca",
+   "Derince",
+   "Dilovası",
+   "Gebze",
+   "Gölcük",
+   "Kandıra",
+   "Karamürsel",
+   "Kartepe",
+   "Körfez",
+   "Çayırova",
+   "İzmit"
+  ]
+ },
+ {
+  "plate": 42,
+  "name": "Konya",
+  "image": "konya",
+  "region": "Central Anatolia",
+  "population": 2343409,
+  "area": 40838,
+  "altitude": 1023,
+  "areaCodes": [
+   332
+  ],
+  "latitude": 37.8727,
+  "longitude": 32.4924,
+  "famousFor": "The Mevlana Museum",
+  "districts": [
+   "Ahırlı",
+   "Akören",
+   "Akşehir",
+   "Altınekin",
+   "Beyşehir",
+   "Bozkır",
+   "Cihanbeyli",
+   "Derbent",
+   "Derebucak",
+   "Doğanhisar",
+   "Emirgazi",
+   "Ereğli",
+   "Güneysınır",
+   "Hadim",
+   "Halkapınar",
+   "Hüyük",
+   "Ilgın",
+   "Kadınhanı",
+   "Karapınar",
+   "Karatay",
+   "Kulu",
+   "Meram",
+   "Sarayönü",
+   "Selçuklu",
+   "Seydişehir",
+   "Taşkent",
+   "Tuzlukçu",
+   "Yalıhüyük",
+   "Yunak",
+   "Çeltik",
+   "Çumra"
+  ]
+ },
+ {
+  "plate": 43,
+  "name": "Kütahya",
+  "image": "kutahya",
+  "region": "Aegean",
+  "population": 570478,
+  "area": 11634,
+  "altitude": 958,
+  "areaCodes": [
+   274
+  ],
+  "latitude": 39.4199,
+  "longitude": 29.9858,
+  "famousFor": "Painted ceramics",
+  "districts": [
+   "Altıntaş",
+   "Aslanapa",
+   "Domaniç",
+   "Dumlupınar",
+   "Emet",
+   "Gediz",
+   "Hisarcık",
+   "Merkez",
+   "Pazarlar",
+   "Simav",
+   "Tavşanlı",
+   "Çavdarhisar",
+   "Şaphane"
+  ]
+ },
+ {
+  "plate": 44,
+  "name": "Malatya",
+  "image": "malatya",
+  "region": "Eastern Anatolia",
+  "population": 755854,
+  "area": 12259,
+  "altitude": 970,
+  "areaCodes": [
+   422
+  ],
+  "latitude": 38.3487,
+  "longitude": 38.3191,
+  "famousFor": "Apricots",
+  "districts": [
+   "Akçadağ",
+   "Arapgir",
+   "Arguvan",
+   "Battalgazi",
+   "Darende",
+   "Doğanyol",
+   "Doğanşehir",
+   "Hekimhan",
+   "Kale",
+   "Kuluncak",
+   "Pütürge",
+   "Yazıhan",
+   "Yeşilyurt"
+  ]
+ },
+ {
+  "plate": 45,
+  "name": "Manisa",
+  "image": "manisa",
+  "region": "Aegean",
+  "population": 1477756,
+  "area": 13339,
+  "altitude": 79,
+  "areaCodes": [
+   236
+  ],
+  "latitude": 38.6126,
+  "longitude": 27.4334,
+  "famousFor": "Mineral water",
+  "districts": [
+   "Ahmetli",
+   "Akhisar",
+   "Alaşehir",
+   "Demirci",
+   "Gölmarmara",
+   "Gördes",
+   "Kula",
+   "Köprübaşı",
+   "Kırkağaç",
+   "Salihli",
+   "Saruhanlı",
+   "Sarıgöl",
+   "Selendi",
+   "Soma",
+   "Turgutlu",
+   "Yunusemre",
+   "Şehzadeler"
+  ]
+ },
+ {
+  "plate": 47,
+  "name": "Mardin",
+  "image": "mardin",
+  "region": "Southeastern Anatolia",
+  "population": 903576,
+  "area": 8780,
+  "altitude": 938,
+  "areaCodes": [
+   482
+  ],
+  "latitude": 37.3133,
+  "longitude": 40.7354,
+  "famousFor": "Mırra, a bitter coffee",
+  "districts": [
+   "Artuklu",
+   "Dargeçit",
+   "Derik",
+   "Kızıltepe",
+   "Mazıdağı",
+   "Midyat",
+   "Nusaybin",
+   "Savur",
+   "Yeşilli",
+   "Ömerli"
+  ]
+ },
+ {
+  "plate": 33,
+  "name": "Mersin",
+  "image": "mersin",
+  "region": "Mediterranean",
+  "population": 1956428,
+  "area": 16010,
+  "altitude": 18,
+  "areaCodes": [
+   324
+  ],
+  "latitude": 36.7978,
+  "longitude": 34.6298,
+  "famousFor": "Tantuni",
+  "districts": [
+   "Akdeniz",
+   "Anamur",
+   "Aydıncık",
+   "Bozyazı",
+   "Erdemli",
+   "Gülnar",
+   "Mezitli",
+   "Mut",
+   "Silifke",
+   "Tarsus",
+   "Toroslar",
+   "Yenişehir",
+   "Çamlıyayla"
+  ]
+ },
+ {
+  "plate": 48,
+  "name": "Muğla",
+  "image": "mugla",
+  "region": "Aegean",
+  "population": 1099547,
+  "area": 12654,
+  "altitude": 659,
+  "areaCodes": [
+   252
+  ],
+  "latitude": 37.2152,
+  "longitude": 28.3637,
+  "famousFor": "Wild greens in olive oil",
+  "districts": [
+   "Bodrum",
+   "Dalaman",
+   "Datça",
+   "Fethiye",
+   "Kavaklıdere",
+   "Köyceğiz",
+   "Marmaris",
+   "Menteşe",
+   "Milas",
+   "Ortaca",
+   "Seydikemer",
+   "Ula",
+   "Yatağan"
+  ]
+ },
+ {
+  "plate": 49,
+  "name": "Muş",
+  "image": "mus",
+  "region": "Eastern Anatolia",
+  "population": 389127,
+  "area": 8650,
+  "altitude": 1334,
+  "areaCodes": [
+   436
+  ],
+  "latitude": 38.7322,
+  "longitude": 41.4899,
+  "famousFor": "Cabbage rolls",
+  "districts": [
+   "Bulanık",
+   "Hasköy",
+   "Korkut",
+   "Malazgirt",
+   "Merkez",
+   "Varto"
+  ]
+ },
+ {
+  "plate": 50,
+  "name": "Nevşehir",
+  "image": "nevsehir",
+  "region": "Central Anatolia",
+  "population": 320150,
+  "area": 5485,
+  "altitude": 1197,
+  "areaCodes": [
+   384
+  ],
+  "latitude": 38.625,
+  "longitude": 34.7151,
+  "famousFor": "Cappadocia",
+  "districts": [
+   "Acıgöl",
+   "Avanos",
+   "Derinkuyu",
+   "Gülşehir",
+   "Hacıbektaş",
+   "Kozaklı",
+   "Merkez",
+   "Ürgüp"
+  ]
+ },
+ {
+  "plate": 51,
+  "name": "Niğde",
+  "image": "nigde",
+  "region": "Central Anatolia",
+  "population": 374492,
+  "area": 7234,
+  "altitude": 1239,
+  "areaCodes": [
+   388
+  ],
+  "latitude": 37.9698,
+  "longitude": 34.6764,
+  "famousFor": "Niğde soda",
+  "districts": [
+   "Altunhisar",
+   "Bor",
+   "Merkez",
+   "Ulukışla",
+   "Çamardı",
+   "Çiftlik"
+  ]
+ },
+ {
+  "plate": 52,
+  "name": "Ordu",
+  "image": "ordu",
+  "region": "Black Sea",
+  "population": 768087,
+  "area": 5861,
+  "altitude": 25,
+  "areaCodes": [
+   452
+  ],
+  "latitude": 40.9852,
+  "longitude": 37.8798,
+  "famousFor": "Hazelnuts",
+  "districts": [
+   "Akkuş",
+   "Altınordu",
+   "Aybastı",
+   "Fatsa",
+   "Gölköy",
+   "Gülyalı",
+   "Gürgentepe",
+   "Kabadüz",
+   "Kabataş",
+   "Korgan",
+   "Kumru",
+   "Mesudiye",
+   "Perşembe",
+   "Ulubey",
+   "Çamaş",
+   "Çatalpınar",
+   "Çaybaşı",
+   "Ünye",
+   "İkizce"
+  ]
+ },
+ {
+  "plate": 80,
+  "name": "Osmaniye",
+  "image": "osmaniye",
+  "region": "Mediterranean",
+  "population": 564123,
+  "area": 3320,
+  "altitude": 121,
+  "areaCodes": [
+   328
+  ],
+  "latitude": 37.0734,
+  "longitude": 36.2508,
+  "famousFor": "Peanuts",
+  "districts": [
+   "Bahçe",
+   "Düziçi",
+   "Hasanbeyli",
+   "Kadirli",
+   "Merkez",
+   "Sumbas",
+   "Toprakkale"
+  ]
+ },
+ {
+  "plate": 53,
+  "name": "Rize",
+  "image": "rize",
+  "region": "Black Sea",
+  "population": 346947,
+  "area": 3835,
+  "altitude": 11,
+  "areaCodes": [
+   464
+  ],
+  "latitude": 41.0248,
+  "longitude": 40.5199,
+  "famousFor": "Tea gardens",
+  "districts": [
+   "Ardeşen",
+   "Derepazarı",
+   "Fındıklı",
+   "Güneysu",
+   "Hemşin",
+   "Kalkandere",
+   "Merkez",
+   "Pazar",
+   "Çamlıhemşin",
+   "Çayeli",
+   "İkizdere",
+   "İyidere"
+  ]
+ },
+ {
+  "plate": 54,
+  "name": "Sakarya",
+  "image": "sakarya",
+  "region": "Marmara",
+  "population": 1123693,
+  "area": 4824,
+  "altitude": 41,
+  "areaCodes": [
+   264
+  ],
+  "latitude": 40.7726,
+  "longitude": 30.4039,
+  "famousFor": "A forest park",
+  "districts": [
+   "Adapazarı",
+   "Akyazı",
+   "Arifiye",
+   "Erenler",
+   "Ferizli",
+   "Geyve",
+   "Hendek",
+   "Karapürçek",
+   "Karasu",
+   "Kaynarca",
+   "Kocaali",
+   "Pamukova",
+   "Sapanca",
+   "Serdivan",
+   "Söğütlü",
+   "Taraklı"
+  ]
+ },
+ {
+  "plate": 55,
+  "name": "Samsun",
+  "image": "samsun",
+  "region": "Black Sea",
+  "population": 1392403,
+  "area": 9725,
+  "altitude": 10,
+  "areaCodes": [
+   362
+  ],
+  "latitude": 41.2946,
+  "longitude": 36.3321,
+  "famousFor": "The city of Samsun",
+  "districts": [
+   "19 Mayıs",
+   "Alaçam",
+   "Asarcık",
+   "Atakum",
+   "Ayvacık",
+   "Bafra",
+   "Canik",
+   "Havza",
+   "Kavak",
+   "Ladik",
+   "Salıpazarı",
+   "Tekkeköy",
+   "Terme",
+   "Vezirköprü",
+   "Yakakent",
+   "Çarşamba",
+   "İlkadım"
+  ]
+ },
+ {
+  "plate": 63,
+  "name": "Şanlıurfa",
+  "image": "sanliurfa",
+  "region": "Southeastern Anatolia",
+  "population": 2265800,
+  "area": 19242,
+  "altitude": 527,
+  "areaCodes": [
+   414
+  ],
+  "latitude": 37.1596,
+  "longitude": 38.7919,
+  "famousFor": "Çiğ köfte",
+  "districts": [
+   "Akçakale",
+   "Birecik",
+   "Bozova",
+   "Ceylanpınar",
+   "Eyyübiye",
+   "Halfeti",
+   "Haliliye",
+   "Harran",
+   "Hilvan",
+   "Karaköprü",
+   "Siverek",
+   "Suruç",
+   "Viranşehir"
+  ]
+ },
+ {
+  "plate": 56,
+  "name": "Siirt",
+  "image": "siirt",
+  "region": "Southeastern Anatolia",
+  "population": 332369,
+  "area": 5717,
+  "altitude": 887,
+  "areaCodes": [
+   484
+  ],
+  "latitude": 37.9274,
+  "longitude": 41.9422,
+  "famousFor": "Pistachios",
+  "districts": [
+   "Baykan",
+   "Eruh",
+   "Kurtalan",
+   "Merkez",
+   "Pervari",
+   "Tillo",
+   "Şirvan"
+  ]
+ },
+ {
+  "plate": 57,
+  "name": "Sinop",
+  "image": "sinop",
+  "region": "Black Sea",
+  "population": 225848,
+  "area": 5717,
+  "altitude": 27,
+  "areaCodes": [
+   368
+  ],
+  "latitude": 42.0266,
+  "longitude": 35.1512,
+  "famousFor": "The Sinop coast",
+  "districts": [
+   "Ayancık",
+   "Boyabat",
+   "Dikmen",
+   "Durağan",
+   "Erfelek",
+   "Gerze",
+   "Merkez",
+   "Saraydüzü",
+   "Türkeli"
+  ]
+ },
+ {
+  "plate": 73,
+  "name": "Şırnak",
+  "image": "sirnak",
+  "region": "Southeastern Anatolia",
+  "population": 573666,
+  "area": 7078,
+  "altitude": 1343,
+  "areaCodes": [
+   486
+  ],
+  "latitude": 37.522,
+  "longitude": 42.457,
+  "famousFor": "Ruins on the Tigris",
+  "districts": [
+   "Beytüşşebap",
+   "Cizre",
+   "Güçlükonak",
+   "Merkez",
+   "Silopi",
+   "Uludere",
+   "İdil"
+  ]
+ },
+ {
+  "plate": 58,
+  "name": "Sivas",
+  "image": "sivas",
+  "region": "Central Anatolia",
+  "population": 631401,
+  "area": 28164,
+  "altitude": 1313,
+  "areaCodes": [
+   346
+  ],
+  "latitude": 39.7504,
+  "longitude": 37.0145,
+  "famousFor": "The twin minarets of Sivas",
+  "districts": [
+   "Akıncılar",
+   "Altınyayla",
+   "Divriği",
+   "Doğanşar",
+   "Gemerek",
+   "Gölova",
+   "Gürün",
+   "Hafik",
+   "Kangal",
+   "Koyulhisar",
+   "Merkez",
+   "Suşehri",
+   "Ulaş",
+   "Yıldızeli",
+   "Zara",
+   "İmranlı",
+   "Şarkışla"
+  ]
+ },
+ {
+  "plate": 59,
+  "name": "Tekirdağ",
+  "image": "tekirdag",
+  "region": "Marmara",
+  "population": 1208441,
+  "area": 6190,
+  "altitude": 28,
+  "areaCodes": [
+   282
+  ],
+  "latitude": 40.9781,
+  "longitude": 27.5108,
+  "famousFor": "Tekirdağ meatballs",
+  "districts": [
+   "Ergene",
+   "Hayrabolu",
+   "Kapaklı",
+   "Malkara",
+   "Marmaraereğlisi",
+   "Muratlı",
+   "Saray",
+   "Süleymanpaşa",
+   "Çerkezköy",
+   "Çorlu",
+   "Şarköy"
+  ]
+ },
+ {
+  "plate": 60,
+  "name": "Tokat",
+  "image": "tokat",
+  "region": "Black Sea",
+  "population": 614141,
+  "area": 10042,
+  "altitude": 630,
+  "areaCodes": [
+   356
+  ],
+  "latitude": 40.3234,
+  "longitude": 36.5522,
+  "famousFor": "Tokat kebab",
+  "districts": [
+   "Almus",
+   "Artova",
+   "Başçiftlik",
+   "Erbaa",
+   "Merkez",
+   "Niksar",
+   "Pazar",
+   "Reşadiye",
+   "Sulusaray",
+   "Turhal",
+   "Yeşilyurt",
+   "Zile"
+  ]
+ },
+ {
+  "plate": 61,
+  "name": "Trabzon",
+  "image": "trabzon",
+  "region": "Black Sea",
+  "population": 823323,
+  "area": 4628,
+  "altitude": 36,
+  "areaCodes": [
+   462
+  ],
+  "latitude": 41.0055,
+  "longitude": 39.7301,
+  "famousFor": "Uzungöl",
+  "districts": [
+   "Akçaabat",
+   "Araklı",
+   "Arsin",
+   "Beşikdüzü",
+   "Dernekpazarı",
+   "Düzköy",
+   "Hayrat",
+   "Köprübaşı",
+   "Maçka",
+   "Of",
+   "Ortahisar",
+   "Sürmene",
+   "Tonya",
+   "Vakfıkebir",
+   "Yomra",
+   "Çarşıbaşı",
+   "Çaykara",
+   "Şalpazarı"
+  ]
+ },
+ {
+  "plate": 62,
+  "name": "Tunceli",
+  "image": "tunceli",
+  "region": "Eastern Anatolia",
+  "population": 85083,
+  "area": 7582,
+  "altitude": 922,
+  "areaCodes": [
+   428
+  ],
+  "latitude": 39.1061,
+  "longitude": 39.5483,
+  "famousFor": "Tunceli and its river",
+  "districts": [
+   "Hozat",
+   "Mazgirt",
+   "Merkez",
+   "Nazımiye",
+   "Ovacık",
+   "Pertek",
+   "Pülümür",
+   "Çemişgezek"
+  ]
+ },
+ {
+  "plate": 64,
+  "name": "Uşak",
+  "image": "usak",
+  "region": "Aegean",
+  "population": 374405,
+  "area": 5555,
+  "altitude": 915,
+  "areaCodes": [
+   276
+  ],
+  "latitude": 38.674,
+  "longitude": 29.4058,
+  "famousFor": "Tarhana soup",
+  "districts": [
+   "Banaz",
+   "Eşme",
+   "Karahallı",
+   "Merkez",
+   "Sivaslı",
+   "Ulubey"
+  ]
+ },
+ {
+  "plate": 65,
+  "name": "Van",
+  "image": "van",
+  "region": "Eastern Anatolia",
+  "population": 1112013,
+  "area": 20921,
+  "altitude": 1728,
+  "areaCodes": [
+   432
+  ],
+  "latitude": 38.5009,
+  "longitude": 43.3946,
+  "famousFor": "The Van cat",
+  "districts": [
+   "Bahçesaray",
+   "Başkale",
+   "Edremit",
+   "Erciş",
+   "Gevaş",
+   "Gürpınar",
+   "Muradiye",
+   "Saray",
+   "Tuşba",
+   "Çaldıran",
+   "Çatak",
+   "Özalp",
+   "İpekyolu"
+  ]
+ },
+ {
+  "plate": 77,
+  "name": "Yalova",
+  "image": "yalova",
+  "region": "Marmara",
+  "population": 311635,
+  "area": 798,
+  "altitude": 8,
+  "areaCodes": [
+   226
+  ],
+  "latitude": 40.6583,
+  "longitude": 29.27,
+  "famousFor": "The Yalova coast",
+  "districts": [
+   "Altınova",
+   "Armutlu",
+   "Merkez",
+   "Termal",
+   "Çiftlikköy",
+   "Çınarcık"
+  ]
+ },
+ {
+  "plate": 66,
+  "name": "Yozgat",
+  "image": "yozgat",
+  "region": "Central Anatolia",
+  "population": 413208,
+  "area": 13690,
+  "altitude": 1317,
+  "areaCodes": [
+   354
+  ],
+  "latitude": 39.8222,
+  "longitude": 34.8081,
+  "famousFor": "Bulgur with crocus flowers",
+  "districts": [
+   "Akdağmadeni",
+   "Aydıncık",
+   "Boğazlıyan",
+   "Kadışehri",
+   "Merkez",
+   "Saraykent",
+   "Sarıkaya",
+   "Sorgun",
+   "Yenifakılı",
+   "Yerköy",
+   "Çandır",
+   "Çayıralan",
+   "Çekerek",
+   "Şefaatli"
+  ]
+ },
+ {
+  "plate": 67,
+  "name": "Zonguldak",
+  "image": "zonguldak",
+  "region": "Black Sea",
+  "population": 585203,
+  "area": 3342,
+  "altitude": 10,
+  "areaCodes": [
+   372
+  ],
+  "latitude": 41.4527,
+  "longitude": 31.7876,
+  "famousFor": "Roasted chestnuts",
+  "districts": [
+   "Alaplı",
+   "Devrek",
+   "Ereğli",
+   "Gökçebey",
+   "Kilimli",
+   "Kozlu",
+   "Merkez",
+   "Çaycuma"
+  ]
+ }
+]
