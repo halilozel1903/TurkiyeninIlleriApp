@@ -4,7 +4,9 @@
 
 *Türkiye'nin İlleri*: an iOS app about the 81 provinces of Türkiye, written in SwiftUI.
 
-<!-- shots -->
+| Provinces | A province | Quiz |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/provinces.png" width="220" alt="Provinces"> | <img src="docs/screenshots/province.png" width="220" alt="A province"> | <img src="docs/screenshots/quiz.png" width="220" alt="Quiz"> |
 
 ## Features
 
